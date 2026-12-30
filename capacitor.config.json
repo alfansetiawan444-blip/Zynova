@@ -1,0 +1,14 @@
+{
+  "appId": "com.auvalys.studio",
+  "appName": "Auvalys Studio",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "url": "https://auvalys-studio.ai.studio"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0a0a0c"
+  }
+}
